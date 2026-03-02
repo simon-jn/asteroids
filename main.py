@@ -42,6 +42,7 @@ def main():
         log_state()
 
         updatable.update(dt)
+        player.cooldown -= dt
 
         for asteroid in asteroids:
             if asteroid.collides_with(player):
